@@ -1,0 +1,8 @@
+*.jsonl
+*.gguf
+*.safetensors
+checkpoints/
+__pycache__/
+.env
+*.pyc
+.venv/
